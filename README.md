@@ -31,9 +31,3 @@ pip install -r requirements.txt
 (doluluk_getir, tahmin_yap, uyari_kontrol, donem_ozeti, model_basarisi) çağıracağına kendisi karar verir
 (function calling), sonucu Türkçe açıklar. Tahminler İstanbul toplamı ya da tek bir baraj için, 1-90 gün sonrası için yapılabilir. Anahtar yoksa kural tabanlı yedek mod çalışır.
 
-Gemini anahtarı: https://aistudio.google.com/apikey adresinden ücretsiz alınır ve
-`.streamlit/secrets.toml` dosyasına yazılır (bu dosya git'e girmez):
-```toml
-GEMINI_API_KEY = "buraya-anahtar"
-```
-Çalıştırma: `streamlit run app/panel.py` → üstteki menüden **Tahmin Ajanı**.
